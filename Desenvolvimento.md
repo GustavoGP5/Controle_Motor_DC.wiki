@@ -17,4 +17,6 @@ A partir de diversas aulas adquirimos conhecimento e a capacidade de trabalhar c
 Para realizar a capacidade de inverter o sentido de giro foi utilizado uma [Ponte H](https://mundoprojetado.com.br/ponte-h-o-que-e-e-como-funciona/) um circuito que serve para variar o sentido da corrente em uma determinada carga, bem como controlar sua potência.
 
 Em busca de uma conclusão concreta, tivemos diversas falhas que necessitaram de um reparo, entre essas falhas estão:
+* Pickkit conectado ao Pick assim retirando parcela da energia levada ao port B e causando mal funcionamento do teclado.
+* Falhas em busca de um código correto
 * 

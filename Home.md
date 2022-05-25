@@ -33,24 +33,3 @@ Resistor:O [Resistor](https://mundoeducacao.uol.com.br/fisica/resistores.htm) 10
 
 Temos como objetivo de projeto criar um protótipo onde a programação feita nos computadores possa ser utilizada adequadamente, onde cada tecla pressionada tenha a sua devida ação ao display e também para o motor de corrente contínua, tendo um projeto totalmente funcional efetuado com total êxito. Além disso, o grupo espera poder ter maior aprofundamento em todas as etapas do projeto, contando com o protótipo ou a programação pelo software, conseguindo assim realizar com maior facilidade e ganhando maior conhecimento sobre a matéria de eletrônica.
 
-# Desenvolvimento:
-
-O projeto foi separado com base no que cada integrante tivesse maior conhecimento, onde foram selecionadas as seguintes funções:
-
-### Integrantes
-
-Firmware/Líder: João Vitor
-
-Projeto Eletrônico: Kaique Alves
- 
-Protótipo: Selival Gomes
-
-Documentação: Gustavo Pereira 
-***
-A partir de diversas aulas adquirimos conhecimento e a capacidade de trabalhar com os materiais pré requisitados. Foi possível, mesmo com certa dificuldade, efetuar um código a partir de softwares como o [Proteus](https://www.labsis.com.br/index.php/produtos/proteus), [MPLABX](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide) entre outros, onde todos os aparelhos funcionassem mutuamente dentro desses simuladores. A partir de uma aula, um dos integrantes teve tempo para realizar a montagem do display, sendo possível efetuar as conexões com as placas e finalmente ligá-lo com funcionalidade de uma forma física.  
-
-Para realizar a capacidade de inverter o sentido de giro foi utilizado uma [Ponte H](https://mundoprojetado.com.br/ponte-h-o-que-e-e-como-funciona/) um circuito que serve para variar o sentido da corrente em uma determinada carga, bem como controlar sua potência.
-
-Em busca de uma conclusão concreta, tivemos diversas falhas que necessitaram de um reparo, entre essas falhas estão:
--->
--->

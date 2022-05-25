@@ -33,3 +33,8 @@ Resistor:O [Resistor](https://mundoeducacao.uol.com.br/fisica/resistores.htm) 10
 
 Temos como objetivo de projeto criar um protótipo onde a programação feita nos computadores possa ser utilizada adequadamente, onde cada tecla pressionada tenha a sua devida ação ao display e também para o motor de corrente contínua, tendo um projeto totalmente funcional efetuado com total êxito. Além disso, o grupo espera poder ter maior aprofundamento em todas as etapas do projeto, contando com o protótipo ou a programação pelo software, conseguindo assim realizar com maior facilidade e ganhando maior conhecimento sobre a matéria de eletrônica.
 
+
+***
+
+
+# [Next page](https://github.com/GustavoGP5/Controle_Motor_DC/wiki/Desenvolvimento/_edit)

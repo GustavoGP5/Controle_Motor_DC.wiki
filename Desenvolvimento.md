@@ -19,4 +19,3 @@ Para realizar a capacidade de inverter o sentido de giro foi utilizado uma [Pont
 Em busca de uma conclusão concreta, tivemos diversas falhas que necessitaram de um reparo, entre essas falhas estão:
 * Pickkit conectado ao Pick assim retirando parcela da energia levada ao port B e causando mal funcionamento do teclado.
 * Falhas em busca de um código correto
-* 

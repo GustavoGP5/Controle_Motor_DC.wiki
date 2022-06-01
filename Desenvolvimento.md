@@ -19,5 +19,17 @@ Para realizar a capacidade de inverter o sentido de giro foi utilizado uma [Pont
 Em busca de uma conclusão concreta, tivemos diversas falhas que necessitaram de um reparo, entre essas falhas estão:
 * Pickkit conectado ao Pick assim retirando parcela da energia levada ao port B e causando mal funcionamento do teclado.
 * Falhas em busca de um código correto
+Durante o desenvolvimento foram criados modelos virtuais das placas no modelo PCB, como pode ser visto nas imagens a seguir:
+
+![PCdoB](https://user-images.githubusercontent.com/88776406/171391292-174f365d-9304-4420-8a71-70f6f1f6602f.PNG)
+
+[Placa de gravação do Pick](https://easyeda.com/editor#id=038294db56ec43c2ad85ea3ca3b4b163|316c1a49e3cd41bab42e14cec9a03fb5|b28c5fe135ee45589d732e6b4ff91bb0)
+
+
+
+![PcdoB 2](https://user-images.githubusercontent.com/88776406/171391411-d10ea068-5d47-4fe6-9296-999d44fa6e32.PNG)
+
+[Placa geral do projeto](https://easyeda.com/editor#id=038294db56ec43c2ad85ea3ca3b4b163|316c1a49e3cd41bab42e14cec9a03fb5|b28c5fe135ee45589d732e6b4ff91bb0)
+
 
 # [Next page](https://github.com/GustavoGP5/Controle_Motor_DC/wiki/Conclus%C3%A3o)

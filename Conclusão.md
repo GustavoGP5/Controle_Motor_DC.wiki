@@ -12,7 +12,14 @@ Próximo ao final do projeto contemplamos a funcionalidade total do projeto fís
 
 
 
-# [Vídeo do projeto em funcionamento](https://user-images.githubusercontent.com/88776406/171399658-812e5403-dfb9-4f9f-959e-155ef0f873b4.mp4)
+# Vídeos: 
+
+https://user-images.githubusercontent.com/88776406/171413317-2b31b530-aeb7-48cc-a5fb-0134e0932e9c.mp4
+
+https://user-images.githubusercontent.com/88776406/171413331-5fe8c118-ae29-4f42-80dd-c3730b634108.mp4
+
+
+
 
 
 

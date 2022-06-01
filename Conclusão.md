@@ -4,9 +4,12 @@ Após alguns meses em desenvolvimento desse projeto, adquirimos capacidade super
 Próximo ao final do projeto contemplamos a funcionalidade total do projeto físico utilizando os dados já citados anteriormente, a seguir podemos ver fotos e vídeo do funcionamento do projeto:
 
     
-![IMG-20220525-WA0025](https://user-images.githubusercontent.com/88776406/171398193-3bb5e0d8-ec0d-4bdb-bc78-417ce1a887d0.jpg)
+![IMG-20220601-WA0004](https://user-images.githubusercontent.com/88776406/171402552-927eb381-4d4b-407c-b06f-e372266b0c7b.jpg)
 
-![IMG-20220525-WA0026](https://user-images.githubusercontent.com/88776406/171398201-b45c2529-2e78-4d27-b38f-c041b7fcd1a7.jpg)
+
+
+![20220601_091202 (1)](https://user-images.githubusercontent.com/88776406/171403098-8e3b8cac-2bfe-42dd-a526-c1a1c45977bd.jpg)
+
 
 
 # [Vídeo do projeto em funcionamento](https://user-images.githubusercontent.com/88776406/171399658-812e5403-dfb9-4f9f-959e-155ef0f873b4.mp4)

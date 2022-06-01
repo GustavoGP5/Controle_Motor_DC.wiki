@@ -31,14 +31,6 @@ Durante o desenvolvimento foram criados modelos virtuais das placas no modelo PC
 
 ## [Placa geral do projeto](https://easyeda.com/editor#id=038294db56ec43c2ad85ea3ca3b4b163)
 
-## Vídeos: 
-
-https://user-images.githubusercontent.com/88776406/171411137-b4127f60-0fb2-413d-95b3-6a98edcb6f6c.mp4
-
-
-https://user-images.githubusercontent.com/88776406/171411180-6e60b9c0-4138-4be7-8dde-e2e559e8857d.mp4
-
-
 
 
 

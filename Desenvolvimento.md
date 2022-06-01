@@ -23,7 +23,7 @@ Durante o desenvolvimento foram criados modelos virtuais das placas no modelo PC
 
 ![PCdoB](https://user-images.githubusercontent.com/88776406/171391292-174f365d-9304-4420-8a71-70f6f1f6602f.PNG)
 
-## [Placa de gravação do Pick](https://easyeda.com/editor#id=038294db56ec43c2ad85ea3ca3b4b163|316c1a49e3cd41bab42e14cec9a03fb5|b28c5fe135ee45589d732e6b4ff91bb0)
+## [Placa de gravação do Pick](https://oshwlab.com/kako_05/pcb-2-o-retorno)
 
 
 

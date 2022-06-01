@@ -31,7 +31,7 @@ Placa de gravação do Pick
 
 Placa geral do projeto
 
-[Visualização das placas pelo software](https://easyeda.com/editor#id=038294db56ec43c2ad85ea3ca3b4b163|316c1a49e3cd41bab42e14cec9a03fb5|b28c5fe135ee45589d732e6b4ff91bb0)
+## [Visualização das placas pelo software](https://easyeda.com/editor#id=038294db56ec43c2ad85ea3ca3b4b163|316c1a49e3cd41bab42e14cec9a03fb5|b28c5fe135ee45589d732e6b4ff91bb0)
 
 
 # [Next page](https://github.com/GustavoGP5/Controle_Motor_DC/wiki/Conclus%C3%A3o)
